@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://www.afisaproyalacademy.com/sitemap.xml
+Allow: / Sitemap: https://www.afisaproyalacademy.com/sitemap.xml
